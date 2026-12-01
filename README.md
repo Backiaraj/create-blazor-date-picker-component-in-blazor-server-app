@@ -33,7 +33,7 @@ This sample application provides a complete example of integrating the Blazor Da
 * Clone or download this repository.
 * Open the repository folder in Visual Studio Code.
 * Open the integrated terminal.
-* Ensure that you are in the repository root directory where the `TextBoxCustomization.csproj` file is located.
+* Ensure that you are in the repository root directory where the `AddingDatePicker.csproj` file is located.
 * Restore the project dependencies:
 
 ```bash
